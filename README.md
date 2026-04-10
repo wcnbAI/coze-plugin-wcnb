@@ -50,11 +50,7 @@
 
 ## 注意事项
 
-- **`api_key` 必须为真实令牌**：代码会将密钥放入 HTTP `Authorization` 头，**不能**使用「你的密钥」等中文占位文案，否则可能报错。
+- **`api_key` 必须为真实令牌**，**不能**使用「你的密钥」等中文占位文案，否则可能报错。
 - 默认调用路径为：`{base_url}/v1beta/models/gemini-3-pro-image-preview:generateContent`，与 wcnb 当前开放的 Gemini 生图接口一致；若服务端升级路径，请以官方文档为准并酌情修改 `coze.py` 中的 URL 构造方式。
 - 单次请求超时时间为 120 秒，生图较慢时请耐心等待或在工作流侧加重试策略。
 
-## 仓库与许可
-
-- 源码：[wcnbAI/coze-plugin-wcnb](https://github.com/wcnbAI/coze-plugin-wcnb)
-- 使用本仓库即表示你了解并遵守 wcnb、Coze 各自的服务条款与使用规范。
